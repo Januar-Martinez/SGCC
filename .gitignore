@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---------------------------------------------------------------
+# PRIVACIDAD: por defecto NINGÚN Excel entra al repo.
+# Solo se permiten (con "!") los ejemplos ficticios y la plantilla.
+# ---------------------------------------------------------------
+*.xlsx
+*.xls
+*.csv
+~$*
+
+!data/ejemplo/*.xlsx
+!plantillas/*.xlsx
+
+# Carpetas de trabajo: se conserva la carpeta, no su contenido
+data/real/*
+!data/real/.gitkeep
+output/*
+!output/.gitkeep
