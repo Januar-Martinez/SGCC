@@ -231,8 +231,8 @@ __marimo__/
 *.csv
 ~$*
 
-!data/ejemplo/*.xlsx
-!plantillas/*.xlsx
+!data/example/*.xlsx
+!templates/*.xlsx
 
 # Carpetas de trabajo: se conserva la carpeta, no su contenido
 data/real/*
