@@ -232,7 +232,6 @@ __marimo__/
 ~$*
 
 !data/example/*.xlsx
-!templates/*.xlsx
 
 # Carpetas de trabajo: se conserva la carpeta, no su contenido
 data/real/*
